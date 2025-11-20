@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 11 - Ajax JSON</title>
+</head>
+<body>
+
+<h2>Lab 11 - Ajax JSON Example</h2>
+<p>Check the console to see the JSON result.</p>
+
+<script>
+    fetch("data.php")
+        .then(response => response.json())
+        .then(data => {
+            console.log("JSON from PHP:");
+            console.log(data);
+        })
+        .catch(error => console.error("Error:", error));
+</script>
+
+</body>
+</html>
